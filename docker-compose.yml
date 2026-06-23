@@ -1,0 +1,8 @@
+services:
+  candidate_surname:
+    build: .
+    ports:
+    - "8080:8080"
+    - "1883:1883"
+    volumes:
+    - ./dags:/opt/airflow/dags
